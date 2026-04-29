@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\User\\\\Desktop\\\\sites\\\\O&J_nagradna\\\\public\\\\icons\")",
+      "Bash(cp \"C:\\\\Users\\\\User\\\\Desktop\\\\sites\\\\O&J_nagradna\\\\icons/\"*.png \"C:\\\\Users\\\\User\\\\Desktop\\\\sites\\\\O&J_nagradna\\\\public\\\\icons/\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "PowerShell(node \"C:\\\\Users\\\\User\\\\Desktop\\\\sites\\\\O&J_nagradna\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --noEmit --project \"C:\\\\Users\\\\User\\\\Desktop\\\\sites\\\\O&J_nagradna\\\\tsconfig.json\" 2>&1)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -L -o public/logo.png \"https://www.figma.com/api/mcp/asset/4e2db0af-e511-44f2-99d8-aba2097c509f\")",
+      "Bash(curl -L -o public/avatar.png \"https://www.figma.com/api/mcp/asset/9a44da39-3d73-4e5d-b1da-af1399d1d78a\")",
+      "Bash(curl -L -o public/avatar-1st.png \"https://www.figma.com/api/mcp/asset/a5d2bc5c-6ee3-4183-a9a7-265515ea41e6\")",
+      "Bash(curl -L -o public/avatar-2nd.png \"https://www.figma.com/api/mcp/asset/f2dea109-f818-4c2a-9261-a9be7a49a007\")",
+      "Bash(curl -L -o public/rank-badge.png \"https://www.figma.com/api/mcp/asset/52d87681-2c4f-451a-9024-11f39f27fcc3\")",
+      "Bash(mv rank-badge.png rank-badge.svg)",
+      "Bash(mv qr-code.png qr-code.svg)",
+      "Bash(mv score-star.png score-star.svg)",
+      "Bash(curl -L -o public/qr-pattern.png \"https://www.figma.com/api/mcp/asset/4ee880b2-15f0-4e44-b8a0-f21c3704e633\")",
+      "Bash(xxd)",
+      "Bash(node node_modules/vite/bin/vite.js --port 5173)",
+      "mcp__43080c09-b0cb-4b60-85ef-5915e3a65655__whoami",
+      "mcp__43080c09-b0cb-4b60-85ef-5915e3a65655__get_metadata",
+      "mcp__43080c09-b0cb-4b60-85ef-5915e3a65655__get_design_context",
+      "mcp__43080c09-b0cb-4b60-85ef-5915e3a65655__get_variable_defs",
+      "mcp__43080c09-b0cb-4b60-85ef-5915e3a65655__get_screenshot",
+      "Bash(npm ls *)",
+      "Bash(dir /s /b .)",
+      "Bash(findstr /v \"node_modules\")",
+      "Bash(findstr /v \".next\")"
+    ]
+  }
+}
